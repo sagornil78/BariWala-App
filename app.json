@@ -1,18 +1,23 @@
 {
   "expo": {
-    "name": "BariGo",
-    "slug": "barigo",
-    "owner": "team-sagor",
+    "name": "BariWala",
+    "slug": "bariwala-app",
     "version": "1.0.0",
     "orientation": "portrait",
+    "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "android": {
-      "package": "com.sagor.barigo"
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0D47A1"
     },
-    "extra": {
-      "eas": {
-        "projectId": "5466718d-9c6b-4bc7-8040-8af08cd68cb3"
-      }
+    "web": {
+      "favicon": "./assets/icon.png",
+      "name": "BariWala - Smart Rent Manager",
+      "shortName": "BariWala",
+      "themeColor": "#0D47A1",
+      "backgroundColor": "#FFFFFF",
+      "display": "standalone"
     }
   }
 }
