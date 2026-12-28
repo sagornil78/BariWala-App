@@ -25,6 +25,12 @@
       "themeColor": "#0D47A1",
       "backgroundColor": "#FFFFFF",
       "display": "standalone"
+    },
+    "owner": "team-sagor",
+    "extra": {
+      "eas": {
+        "projectId": "5466718d-9c6b-4bc7-8040-8af08cd68cb3"
+      }
     }
   }
 }
