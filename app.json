@@ -11,6 +11,13 @@
       "resizeMode": "contain",
       "backgroundColor": "#0D47A1"
     },
+    "android": {
+      "package": "com.bariwala.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#0D47A1"
+      }
+    },
     "web": {
       "favicon": "./assets/icon.png",
       "name": "BariWala - Smart Rent Manager",
